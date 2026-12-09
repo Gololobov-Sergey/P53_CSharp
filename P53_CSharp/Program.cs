@@ -1,9 +1,60 @@
-﻿using System.Text;
+﻿using Microsoft.VisualBasic;
+using System.Runtime.CompilerServices;
+using System.Text;
 
 namespace P53_CSharp
 {
     internal class Program
     {
+
+        static void MyFunc(ref int[] arr, ref int a, out int b)
+        {
+            Console.WriteLine("In Func");
+            Console.WriteLine(arr[0]);
+            Console.WriteLine(a);
+            //arr[0] = 1000;
+            arr = new int[] {7,87,98,9,0,9,8 };
+            a = 999;
+            Console.WriteLine("-----------");
+            Console.WriteLine(arr[0]);
+            Console.WriteLine(a);
+
+            b = 555;
+        }
+
+        static int GetSum(params int[] arr)
+        {
+            int s = 0;
+            for (int i = 0; i < arr.Length; i++)
+            {
+                s += arr[i];
+            }
+            return s;
+        }
+
+        static void F1()
+        {
+            F2();
+        }
+
+        static void F2()
+        {
+            try
+            {
+                int a = Convert.ToInt32(Console.ReadLine());
+                int b = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine(a / b);
+            }
+            catch (Exception ex)
+            {
+                //Console.WriteLine(ex.Message);
+                throw; // new DivideByZeroException("Division by zero 222 is not allowed.", ex);
+            }
+
+            
+        }
+
+
         static void Main(string[] args)
         {
             Console.OutputEncoding = Encoding.UTF8;
@@ -16,6 +67,102 @@ namespace P53_CSharp
             //Console.SetBufferSize(30, 15);
             Console.Clear();
 
+
+            //// 09.12.2026 ////
+
+
+            Console.WriteLine(DayOfWeek.Monday);
+            Console.WriteLine(FirstDayOfWeek.Monday);
+
+
+
+
+            //checked
+            //{
+            //byte b = 100;
+            //b += 200;
+            //Console.WriteLine(b);
+            //}
+
+            //try
+            //{
+            //    F1();
+            //}
+            //catch (DivideByZeroException ex)
+            //{
+            //    Console.WriteLine(ex.Message);
+            //    Console.WriteLine(ex.StackTrace);
+            //    Console.WriteLine(ex.TargetSite);
+            //    Console.WriteLine(ex.HResult);
+            //    Console.WriteLine(ex.HelpLink);
+            //    Console.WriteLine(ex.InnerException!.Message);
+            //    Console.WriteLine(ex.InnerException!.Source);
+            //    Console.WriteLine(ex.InnerException!.StackTrace);
+            //    Console.WriteLine(ex.InnerException!.TargetSite);
+            //}
+            //catch (Exception ex) when (ex is FormatException || ex is OverflowException)
+            //{
+            //    Console.WriteLine(ex.Message);
+            //}
+            //finally
+            //{
+            //    Console.WriteLine("Finally");
+            //}
+
+            //string s = "2*2 ";
+            //var result = s.Split("*", StringSplitOptions.RemoveEmptyEntries);
+            //int a = 9;
+
+            (int Salary, string Message) s = (1000, "Hello");
+            s.Salary = 2000;
+
+
+
+            //City city = new City("Kyiv", "Lviv", "Kharkiv", "Odessa");
+            //city.MyProperty = 100;  
+            //int a = city.MyProperty;
+
+            //City city1 = new City { Code = 44, MyProperty = 1000 };
+
+
+            //// 07.12.2026 ////
+
+
+            //int[] arr = { 1, 2, 3, 4, 5 };
+            //int a = 10;
+            //Console.WriteLine(arr[0]);
+            //Console.WriteLine(a);
+            //Console.WriteLine();
+
+            //MyFunc(ref arr, ref a, out int b);
+            //Console.WriteLine("After Func");
+            //Console.WriteLine(arr[0]);
+            //Console.WriteLine(a);
+            //Console.WriteLine(b);
+
+            //Console.WriteLine(GetSum(2,3,4));
+
+            //Tuple<int, int> t = new Tuple<int, int>(100, 200);
+
+
+            //City city = new City("Kyiv", "Lviv", "Kharkiv", "Odessa");
+            //city.Print();
+
+
+            //Student student = new Student("Vasya Pupkin", new DateOnly(2000, 12, 31), "P53");
+            //Student student1 = new Student();
+            ////student.group = "P53-1";
+            //student.Print();
+
+
+
+            //Student.university = "IT STEP 2";
+            //Console.WriteLine(Student.country);
+
+            //Point point = new Point(1,2);
+            //point.Print();
+            //Point point1 = new Point();
+            //point1.Print();
 
             //// 02.12.2026 ////
 
@@ -111,19 +258,19 @@ namespace P53_CSharp
             //Console.WriteLine(arr.Length);
 
 
-            string s = "mama . . . . papa baba";
+            //string s = "mama . . . . papa baba";
             //Console.WriteLine(s.PadLeft(10, '.'));
             //Console.WriteLine(s.PadRight(10, '.'));
             //Console.WriteLine($"{s:10}");
             //Console.WriteLine($"{s:-10}");
-            var t = s.Split("!?,. ", StringSplitOptions.RemoveEmptyEntries);
-            foreach (var item in t)
-            {
-                Console.WriteLine(item);
-            }
+            //var t = s.Split("!?,. ", StringSplitOptions.RemoveEmptyEntries);
+            //foreach (var item in t)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
-            s += " mama";
-            Console.WriteLine(s);
+            //s += " mama";
+            //Console.WriteLine(s);
 
             //int a = 2;
             //Int32 b = 3;
