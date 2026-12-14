@@ -1,4 +1,5 @@
 ﻿using Microsoft.VisualBasic;
+using System.Drawing;
 using System.Runtime.CompilerServices;
 using System.Text;
 
@@ -68,11 +69,81 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //// 14.12.2026 ////
+
+
+            //Apple a1 = new Apple { Color = "red", Weight = 10 };
+            //Apple a2 = new Apple { Color = "green", Weight = 20 };
+            //Kompot k = a1 + a2;
+            //Apple a3  = new Apple { Color = "yellow", Weight = 15 };
+            //k += a3;
+            //k += new Ingradient { Named = "Sugar", Weight = 10 };
+            //k += new Ingradient { Named = "Water", Weight = 1000 };
+            //k += new Ingradient { Named = "Cherry", Weight = 500 };
+            //k.Print();
+            // Kompot:
+            // Ingradients:
+            // - Apple, red, 10g
+            // - .......
+            // - Water, 1000g
+            // - Sugar, 300g
+            // TOTAL: 1500g
+
+
+
+            
+
+
+            // ++ -- + -
+
+            // + - * / % 
+            // !
+            // > < >= <= != == && || (& |)
+
+            //Point p1 = new Point { X = 5, Y = 10 };
+            //Point p2 = -p1;
+            //p2.Print();
+
+            //p2++;
+            //++p2;
+
+            //p2.Print();
+
+            //Point p3 = p1 + p2;
+            //p3.Print();
+            //p3 = p1 + 10;
+            //p3 = 10 + p1;
+
+            //p2 += p1;
+
+            //if(p1 && p2)
+            //{
+
+            //}
+
+
+            //float f = p1;
+
+            //City c = (City)p1;
+
+
+            //Matrix m = new Matrix(3, 4);
+            //m.Input(1, 9);
+            //m.Print();
+            //int a = m[1, 2];
+            //m["one", "two"] = 100;
+
+
+            //City city1 = new City { Code = 44 };
+            //City city2 = city1;
+            //city2.Code = 512;
+            //Console.WriteLine(city1.Code);
+
             //// 09.12.2026 ////
 
 
-            Console.WriteLine(DayOfWeek.Monday);
-            Console.WriteLine(FirstDayOfWeek.Monday);
+            //Console.WriteLine(DayOfWeek.Monday);
+            //Console.WriteLine(FirstDayOfWeek.Monday);
 
 
 
@@ -113,8 +184,8 @@ namespace P53_CSharp
             //var result = s.Split("*", StringSplitOptions.RemoveEmptyEntries);
             //int a = 9;
 
-            (int Salary, string Message) s = (1000, "Hello");
-            s.Salary = 2000;
+            //(int Salary, string Message) s = (1000, "Hello");
+            //s.Salary = 2000;
 
 
 
@@ -123,7 +194,7 @@ namespace P53_CSharp
             //int a = city.MyProperty;
 
             //City city1 = new City { Code = 44, MyProperty = 1000 };
-
+            //City city2 = city1;
 
             //// 07.12.2026 ////
 
