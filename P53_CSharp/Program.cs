@@ -69,6 +69,23 @@ namespace P53_CSharp
             Console.Clear();
 
 
+            //// 16.12.2026 ////
+            ///
+
+         
+            //Human h = new Human(1, "Vasya Pupkin");
+            //h.Info();
+            //Console.WriteLine(h);
+
+            Human e = new Employee(2, "Petrik Pyatochkin", 1000);
+            Console.WriteLine(e);
+            e.Info();
+            e.Job();
+
+            //Human[] hh = { h, e };
+
+            
+
             //// 14.12.2026 ////
 
 
@@ -91,7 +108,7 @@ namespace P53_CSharp
 
 
 
-            
+
 
 
             // ++ -- + -
